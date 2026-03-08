@@ -4,6 +4,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api.v1.router import api_router
 from app.core.config import settings
 
+import utils.transport
+import utils.session
 # This create a single, global app instance.
 # We configure it with our project name from settings.
 app = FastAPI(
